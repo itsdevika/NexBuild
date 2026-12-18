@@ -80,7 +80,7 @@ Follow these steps to run NexBuild locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/nexbuild.git
+git clone https://github.com/itsdevika/nexbuild.git
 ```
 
 ### 2. Navigate to the Project Directory
